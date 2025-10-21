@@ -1,0 +1,11 @@
+node_modules/
+.env
+
+# Ignore test files and local extras
+test.js
+a4.pdf
+
+# Ignore editor and system files
+.DS_Store
+.vscode/
+*.log
